@@ -41,4 +41,4 @@ tiktoken==0.6.0
 tqdm==4.66.2
 typing_extensions==4.11.0
 urllib3==2.8.0
-Werkzeug==3.0.2
+Werkzeug==3.0.6
