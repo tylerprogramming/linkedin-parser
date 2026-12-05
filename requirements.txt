@@ -1,5 +1,5 @@
 annotated-types==0.6.0
-anyio==4.3.0
+anyio==4.14.2
 apify_client==1.6.4
 apify_shared==1.1.1
 blinker==1.7.0
@@ -11,8 +11,8 @@ distro==1.9.0
 docker==7.0.0
 FLAML==2.1.2
 Flask==3.0.3
-h11==0.14.0
-httpcore==1.0.5
+h11==0.16.0
+httpcore==1.0.9
 httpx==0.27.0
 idna==3.7
 itsdangerous==2.2.0
@@ -40,5 +40,5 @@ termcolor==2.4.0
 tiktoken==0.6.0
 tqdm==4.66.2
 typing_extensions==4.11.0
-urllib3==2.2.1
-Werkzeug==3.0.2
+urllib3==2.8.0
+Werkzeug==3.0.6
